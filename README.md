@@ -10,6 +10,14 @@
 
 A one-page A4 resume for software, backend, data and DevOps engineers. A compact technology matrix sits right under the profile, each job ends with a monospaced stack line, and dates are set in monospace. One clean sans, a single deep teal-green accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for software, backend, data and DevOps engineers.
+
+## Keywords
+
+Kernel resume template, Kernel resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
